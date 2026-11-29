@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "fr-c1-day28-s01",
+   "fr": "Je propose que nous trouvions un terrain d'entente.",
+   "ar": "بقترح نلاقي أرضية مشتركة",
+   "bytes": 23808
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "fr-c1-day28-s02",
+   "fr": "Cette offre est à prendre ou à laisser.",
+   "ar": "العرض ده يا تقبله يا تسيبه",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "fr-c1-day28-s03",
+   "fr": "Nous sommes prêts à faire des concessions.",
+   "ar": "احنا مستعدين نقدم تنازلات",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "fr-c1-day28-s04",
+   "fr": "Mettons les choses au clair dès le départ.",
+   "ar": "خلينا نوضح الأمور من الأول",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "fr-c1-day28-s05",
+   "fr": "Vous avez soulevé un point intéressant.",
+   "ar": "إنت طرحت نقطة مهمة",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "fr-c1-day28-s06",
+   "fr": "Permettez-moi de vous interrompre un instant.",
+   "ar": "اسمحلي أقاطعك لحظة",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "fr-c1-day28-s07",
+   "fr": "Je ne partage pas tout à fait votre analyse.",
+   "ar": "مش متفق تماماً مع تحليلك",
+   "bytes": 21504
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "fr-c1-day28-s08",
+   "fr": "Mon objectif est de parvenir à un compromis équitable.",
+   "ar": "هدفي نوصل لحل وسط عادل",
+   "bytes": 28032
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "fr-c1-day28-s09",
+   "fr": "Revenons à l'essentiel de la discussion.",
+   "ar": "خلينا نرجع لأساس النقاش",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "fr-c1-day28-s10",
+   "fr": "Je vous remercie de votre patience et de votre écoute.",
+   "ar": "شكراً لصبركم واستماعكم",
+   "bytes": 29184
+  }
+ ]
+}

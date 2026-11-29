@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "fr-c1-day29-s01",
+   "fr": "Il n'est pas exclu que la situation évolue.",
+   "ar": "مش مستبعد إن الوضع يتطور",
+   "bytes": 25728
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "fr-c1-day29-s02",
+   "fr": "Force est de reconnaître l'ampleur du problème.",
+   "ar": "لازم نعترف بحجم المشكلة",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "fr-c1-day29-s03",
+   "fr": "Je vous saurais gré de me répondre rapidement.",
+   "ar": "أكون ممتن لو رديت بسرعة",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "fr-c1-day29-s04",
+   "fr": "Cette thèse mérite d'être nuancée.",
+   "ar": "النظرية دي تحتاج تدقيق",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "fr-c1-day29-s05",
+   "fr": "Le doute est le commencement de la sagesse.",
+   "ar": "الشك بداية الحكمة",
+   "bytes": 25152
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "fr-c1-day29-s06",
+   "fr": "Les médias jouent un rôle de contre-pouvoir.",
+   "ar": "الإعلام بيلعب دور قوة مضادة",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "fr-c1-day29-s07",
+   "fr": "Le devoir de mémoire est un acte de justice.",
+   "ar": "واجب الذاكرة فعل عدالة",
+   "bytes": 32448
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "fr-c1-day29-s08",
+   "fr": "Nous sommes prêts à faire des concessions.",
+   "ar": "احنا مستعدين نقدم تنازلات",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "fr-c1-day29-s09",
+   "fr": "Chacun doit assumer sa part de responsabilité.",
+   "ar": "كل واحد لازم يتحمل جزء من المسؤولية",
+   "bytes": 28608
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "fr-c1-day29-s10",
+   "fr": "Nul ne peut ignorer les leçons du passé.",
+   "ar": "مفيش حد يقدر يتجاهل دروس الماضي",
+   "bytes": 22464
+  }
+ ]
+}
