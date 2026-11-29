@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "fr-c1-day11-s01",
+   "fr": "Le patient présente des symptômes inquiétants.",
+   "ar": "المريض بتظهر عليه أعراض مقلقة",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "fr-c1-day11-s02",
+   "fr": "Les médecins ont préconisé une intervention chirurgicale.",
+   "ar": "الأطباء أوصوا بتدخل جراحي",
+   "bytes": 30144
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "fr-c1-day11-s03",
+   "fr": "Ce traitement n'est pas dénué d'effets secondaires.",
+   "ar": "العلاج ده مش خالي من الآثار الجانبية",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "fr-c1-day11-s04",
+   "fr": "La prévention reste la meilleure arme contre la maladie.",
+   "ar": "الوقاية لسه أحسن سلاح ضد المرض",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "fr-c1-day11-s05",
+   "fr": "Le système de santé est en crise.",
+   "ar": "نظام الصحة في أزمة",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "fr-c1-day11-s06",
+   "fr": "Les urgences sont saturées chaque hiver.",
+   "ar": "الطوارئ بتبقى مزدحمة كل شتا",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "fr-c1-day11-s07",
+   "fr": "Il convient de consulter avant toute automédication.",
+   "ar": "لازم نستشير قبل أي علاج ذاتي",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "fr-c1-day11-s08",
+   "fr": "L'espérance de vie a considérablement augmenté.",
+   "ar": "متوسط العمر زاد كتير",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "fr-c1-day11-s09",
+   "fr": "La santé mentale est longtemps restée un tabou.",
+   "ar": "الصحة النفسية فضلت تابو لفترة طويلة",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "fr-c1-day11-s10",
+   "fr": "Il a été rétabli après plusieurs semaines de convalescence.",
+   "ar": "اتعافى بعد أسابيع من النقاهة",
+   "bytes": 32448
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "level": "c1",
+ "day": 12,
+ "count": 24,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "fr-c1-day12-s01",
+   "fr": "Sara, as-tu eu le temps de lire ce roman dont je t'ai parlé ?",
+   "ar": "سارة، لحقتي تقري الرواية اللي كلمتك عنها؟",
+   "bytes": 28608
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "fr-c1-day12-s02",
+   "fr": "Oui, je l'ai dévoré en deux jours.",
+   "ar": "أيوه، التهمتها في يومين",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "fr-c1-day12-s03",
+   "fr": "Qu'en as-tu pensé ?",
+   "ar": "إيه رأيك فيها؟",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "fr-c1-day12-s04",
+   "fr": "L'auteur manie la langue avec une rare élégance.",
+   "ar": "المؤلف بيستخدم اللغة بأناقة نادرة",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "fr-c1-day12-s05",
+   "fr": "Mais l'intrigue m'a paru un peu convenue.",
+   "ar": "لكن الحبكة شفتها مكررة شوية",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "fr-c1-day12-s06",
+   "fr": "Je te trouve sévère. Le narrateur est tout de même énigmatique.",
+   "ar": "شايفك قاسي. الراوي غامض برضه",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "fr-c1-day12-s07",
+   "fr": "Certes, et c'est ce qui sauve le récit.",
+   "ar": "صحيح، وده اللي بينقذ الحكي",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "fr-c1-day12-s08",
+   "fr": "Cette œuvre a pourtant marqué toute une génération.",
+   "ar": "العمل ده ترك أثر على جيل كامل مع ذلك",
+   "bytes": 22848
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "fr-c1-day12-s09",
+   "fr": "Les goûts évoluent, Omar.",
+   "ar": "الأذواق بتتغير يا عمر",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "fr-c1-day12-s10",
+   "fr": "Peut-être. Mais certains livres traversent le temps.",
+   "ar": "يمكن. لكن في كتب بتعدي الزمن",
+   "bytes": 28608
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "fr-c1-day12-s11",
+   "fr": "Je ne le conteste pas. Lequel te vient à l'esprit ?",
+   "ar": "مش بنكر. انهي واحد جه في بالك؟",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "fr-c1-day12-s12",
+   "fr": "Sans hésiter, Les Misérables de Victor Hugo.",
+   "ar": "من غير تردد، البؤساء لفيكتور هوجو",
+   "bytes": 28224
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "fr-c1-day12-s13",
+   "fr": "Un monument, en effet.",
+   "ar": "صرح فعلاً",
+   "bytes": 16704
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "fr-c1-day12-s14",
+   "fr": "J'y ai trouvé une compassion bouleversante.",
+   "ar": "لقيت فيه تعاطف مؤثر",
+   "bytes": 23424
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "fr-c1-day12-s15",
+   "fr": "Hugo dépeint la misère sans jamais la juger.",
+   "ar": "هوجو بيصور البؤس من غير ما يحكم",
+   "bytes": 26112
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "fr-c1-day12-s16",
+   "fr": "C'est là toute la force de la littérature.",
+   "ar": "ده كل قوة الأدب",
+   "bytes": 23808
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "fr-c1-day12-s17",
+   "fr": "Elle nous fait voir le monde par les yeux des autres.",
+   "ar": "بتخلينا نشوف العالم بعيون الناس التانيين",
+   "bytes": 21504
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "fr-c1-day12-s18",
+   "fr": "Je te prêterai mon exemplaire, si tu veux.",
+   "ar": "هسلفك نسختي لو عايز",
+   "bytes": 17472
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "fr-c1-day12-s19",
+   "fr": "Volontiers, je te le rendrai en bon état.",
+   "ar": "بكل سرور، هرجعها لك بحالة كويسة",
+   "bytes": 23424
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "fr-c1-day12-s20",
+   "fr": "Prends ton temps, rien ne presse.",
+   "ar": "خد وقتك، مفيش استعجال",
+   "bytes": 17664
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "fr-c1-day12-s21",
+   "fr": "Lire permet de s'évader sans quitter son fauteuil.",
+   "ar": "القراءة بتسمح نهرب من غير ما نقوم من الكرسي",
+   "bytes": 27264
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "fr-c1-day12-s22",
+   "fr": "Et de s'enrichir au passage.",
+   "ar": "وناخد ثقافة في نفس الوقت",
+   "bytes": 18048
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "fr-c1-day12-s23",
+   "fr": "Je t'en dirai des nouvelles dans quelques semaines.",
+   "ar": "هقولك رأيي بعد كام أسبوع",
+   "bytes": 19392
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "fr-c1-day12-s24",
+   "fr": "Parfait. Bonne lecture, Omar !",
+   "ar": "تمام. قراءة ممتعة يا عمر!",
+   "bytes": 19968
+  }
+ ]
+}
