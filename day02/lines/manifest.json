@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "fr-c1-day02-s01",
+   "fr": "La mise en place de ce dispositif prendra du temps.",
+   "ar": "تطبيق النظام ده هياخد وقت",
+   "bytes": 26112
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "fr-c1-day02-s02",
+   "fr": "L'augmentation des prix inquiète les ménages.",
+   "ar": "زيادة الأسعار بتقلق الأسر",
+   "bytes": 20544
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "fr-c1-day02-s03",
+   "fr": "Suite à son départ, l'équipe a changé de direction.",
+   "ar": "بعد رحيله الفريق غير الإدارة",
+   "bytes": 29184
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "fr-c1-day02-s04",
+   "fr": "La prise de conscience est progressive.",
+   "ar": "الوعي بيتكون تدريجياً",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "fr-c1-day02-s05",
+   "fr": "Le dépassement des objectifs a été salué.",
+   "ar": "تجاوز الأهداف اتحيّا",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "fr-c1-day02-s06",
+   "fr": "L'aboutissement de ces négociations reste incertain.",
+   "ar": "نتيجة المفاوضات دي لسه غير مؤكدة",
+   "bytes": 26688
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "fr-c1-day02-s07",
+   "fr": "La disparition de cette espèce est alarmante.",
+   "ar": "اختفاء النوع ده مقلق",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "fr-c1-day02-s08",
+   "fr": "Après la signature du contrat, nous avons fêté.",
+   "ar": "بعد توقيع العقد احتفلنا",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "fr-c1-day02-s09",
+   "fr": "Le recours à la force est condamné.",
+   "ar": "اللجوء للقوة بيتدان",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "fr-c1-day02-s10",
+   "fr": "La remise en cause du modèle est inévitable.",
+   "ar": "إعادة النظر في النموذج حتمية",
+   "bytes": 28224
+  }
+ ]
+}
