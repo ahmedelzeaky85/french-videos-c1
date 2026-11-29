@@ -1,0 +1,200 @@
+{
+ "level": "c1",
+ "day": 6,
+ "count": 24,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "fr-c1-day06-s01",
+   "fr": "Omar, as-tu suivi le débat d'hier soir ?",
+   "ar": "عمر، تابعت المناظرة امبارح؟",
+   "bytes": 23808
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "fr-c1-day06-s02",
+   "fr": "Oui, et à vrai dire, j'en suis sorti déçu.",
+   "ar": "أيوه، وبصراحة خرجت محبط",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "fr-c1-day06-s03",
+   "fr": "Moi aussi. Force est de constater qu'ils ont éludé les vraies questions.",
+   "ar": "وأنا كمان. لازم نعترف إنهم تهربوا من الأسئلة الحقيقية",
+   "bytes": 35328
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "fr-c1-day06-s04",
+   "fr": "Le candidat avait pourtant promis de lutter contre le chômage.",
+   "ar": "المرشح وعد بمحاربة البطالة مع ذلك",
+   "bytes": 30528
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "fr-c1-day06-s05",
+   "fr": "Il a affirmé que les chiffres s'amélioraient.",
+   "ar": "أكد إن الأرقام بتتحسن",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "fr-c1-day06-s06",
+   "fr": "Selon un sondage, la majorité n'y croit guère.",
+   "ar": "حسب استطلاع، الأغلبية مش مصدقة",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "fr-c1-day06-s07",
+   "fr": "Il serait hasardeux de tirer des conclusions hâtives.",
+   "ar": "هيكون مجازفة نستنتج بسرعة",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "fr-c1-day06-s08",
+   "fr": "Certes, mais la défiance envers les politiques est profonde.",
+   "ar": "صحيح، لكن عدم الثقة في السياسيين عميق",
+   "bytes": 32448
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "fr-c1-day06-s09",
+   "fr": "Tout porte à croire que l'abstention sera record.",
+   "ar": "كل المؤشرات بتدل إن الامتناع هيكون قياسي",
+   "bytes": 25728
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "fr-c1-day06-s10",
+   "fr": "Cela dit, il n'est pas exclu qu'un sursaut survienne.",
+   "ar": "مع ذلك مش مستبعد إن في صحوة",
+   "bytes": 29184
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "fr-c1-day06-s11",
+   "fr": "Tu es plus optimiste que moi.",
+   "ar": "إنت متفائل أكتر مني",
+   "bytes": 16704
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "fr-c1-day06-s12",
+   "fr": "Je préfère garder l'espoir plutôt que céder au cynisme.",
+   "ar": "أفضل أحافظ على الأمل بدل ما أستسلم للتشاؤم",
+   "bytes": 29568
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "fr-c1-day06-s13",
+   "fr": "Encore faudrait-il que les citoyens s'impliquent.",
+   "ar": "بشرط إن المواطنين يشاركوا",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "fr-c1-day06-s14",
+   "fr": "C'est précisément ce que je regrette.",
+   "ar": "ده بالظبط اللي بأسف عليه",
+   "bytes": 17088
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "fr-c1-day06-s15",
+   "fr": "Les jeunes se détournent de la politique traditionnelle.",
+   "ar": "الشباب بيبتعدوا عن السياسة التقليدية",
+   "bytes": 25728
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "fr-c1-day06-s16",
+   "fr": "Ils s'engagent davantage dans des associations.",
+   "ar": "بيشاركوا أكتر في الجمعيات",
+   "bytes": 22848
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "fr-c1-day06-s17",
+   "fr": "Voilà qui est encourageant.",
+   "ar": "ده مشجع",
+   "bytes": 13824
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "fr-c1-day06-s18",
+   "fr": "Il faudrait que cet engagement se traduise dans les urnes.",
+   "ar": "لازم المشاركة دي تظهر في الصناديق",
+   "bytes": 25344
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "fr-c1-day06-s19",
+   "fr": "On ne saurait leur en vouloir de se méfier.",
+   "ar": "مايصحش نلومهم إنهم مش واثقين",
+   "bytes": 19008
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "fr-c1-day06-s20",
+   "fr": "Admettons. Mais le désintérêt ne résout rien.",
+   "ar": "نسلم. لكن عدم الاهتمام مش بيحل حاجة",
+   "bytes": 27072
+  },
+  {
+   "line": 21,
+   "file": "day06-line021.mp3",
+   "sentence_id": "fr-c1-day06-s21",
+   "fr": "Tu as raison, il faut voter, quoi qu'il arrive.",
+   "ar": "عندك حق، لازم نصوت مهما حصل",
+   "bytes": 25344
+  },
+  {
+   "line": 22,
+   "file": "day06-line022.mp3",
+   "sentence_id": "fr-c1-day06-s22",
+   "fr": "Nous irons ensemble dimanche prochain.",
+   "ar": "هنروح سوا يوم الأحد الجاي",
+   "bytes": 18048
+  },
+  {
+   "line": 23,
+   "file": "day06-line023.mp3",
+   "sentence_id": "fr-c1-day06-s23",
+   "fr": "Entendu. Et nous en reparlerons autour d'un café.",
+   "ar": "تمام. وهنتكلم تاني على قهوة",
+   "bytes": 26688
+  },
+  {
+   "line": 24,
+   "file": "day06-line024.mp3",
+   "sentence_id": "fr-c1-day06-s24",
+   "fr": "Avec plaisir, Omar. À dimanche !",
+   "ar": "بكل سرور يا عمر. لحد الأحد!",
+   "bytes": 19392
+  }
+ ]
+}

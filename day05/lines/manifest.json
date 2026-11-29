@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "fr-c1-day05-s01",
+   "fr": "Cette ville est un véritable poumon vert.",
+   "ar": "المدينة دي رئة خضراء حقيقية",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "fr-c1-day05-s02",
+   "fr": "Le temps, ce grand sculpteur, a façonné son visage.",
+   "ar": "الزمن النحات الكبير شكل وشه",
+   "bytes": 34752
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "fr-c1-day05-s03",
+   "fr": "Il a l'esprit aussi vif qu'un éclair.",
+   "ar": "ذكاؤه سريع زي البرق",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "fr-c1-day05-s04",
+   "fr": "La nuit tombait, drapant les toits de silence.",
+   "ar": "الليل بيقع وبيغطي الأسطح بالصمت",
+   "bytes": 28224
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "fr-c1-day05-s05",
+   "fr": "Elle a mis de l'huile sur le feu.",
+   "ar": "زودت النار اشتعالاً",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "fr-c1-day05-s06",
+   "fr": "Un silence de plomb s'abattit sur la salle.",
+   "ar": "سكوت ثقيل نزل على القاعة",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "fr-c1-day05-s07",
+   "fr": "Ses paroles sonnaient comme un adieu.",
+   "ar": "كلامه كان زي وداع",
+   "bytes": 19584
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "fr-c1-day05-s08",
+   "fr": "Le soleil se couchait dans un embrasement d'or.",
+   "ar": "الشمس بتغرب في وهج من ذهب",
+   "bytes": 29568
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "fr-c1-day05-s09",
+   "fr": "Il nageait en plein bonheur.",
+   "ar": "كان غرقان في السعادة",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "fr-c1-day05-s10",
+   "fr": "Les mots lui manquaient pour exprimer sa gratitude.",
+   "ar": "الكلمات خانته للتعبير عن امتنانه",
+   "bytes": 25344
+  }
+ ]
+}
