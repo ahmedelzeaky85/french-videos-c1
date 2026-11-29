@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "fr-c1-day23-s01",
+   "fr": "Il a été promu directeur adjoint.",
+   "ar": "اتروق لنائب مدير",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "fr-c1-day23-s02",
+   "fr": "L'entreprise procède à une restructuration.",
+   "ar": "الشركة بتعمل إعادة هيكلة",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "fr-c1-day23-s03",
+   "fr": "Elle a démissionné pour se reconvertir.",
+   "ar": "استقالت علشان تغير مهنتها",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "fr-c1-day23-s04",
+   "fr": "Le télétravail redéfinit l'organisation des équipes.",
+   "ar": "العمل عن بعد بيعيد تعريف تنظيم الفرق",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "fr-c1-day23-s05",
+   "fr": "Les négociations salariales sont dans l'impasse.",
+   "ar": "مفاوضات الأجور في طريق مسدود",
+   "bytes": 25152
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "fr-c1-day23-s06",
+   "fr": "Il est tenu au secret professionnel.",
+   "ar": "هو ملزم بالسر المهني",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "fr-c1-day23-s07",
+   "fr": "Le bilan de l'année est largement positif.",
+   "ar": "حصيلة السنة إيجابية بشكل كبير",
+   "bytes": 21504
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "fr-c1-day23-s08",
+   "fr": "Elle a su fédérer son équipe autour du projet.",
+   "ar": "عرفت توحد فريقها حول المشروع",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "fr-c1-day23-s09",
+   "fr": "Le préavis est de trois mois.",
+   "ar": "مدة الإخطار تلات شهور",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "fr-c1-day23-s10",
+   "fr": "Je souhaite évoluer vers un poste à responsabilités.",
+   "ar": "عايز اتطور لمنصب مسؤولية",
+   "bytes": 28608
+  }
+ ]
+}

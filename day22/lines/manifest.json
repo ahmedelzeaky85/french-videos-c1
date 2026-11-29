@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "fr-c1-day22-s01",
+   "fr": "L'exposition rassemble des chefs-d'œuvre de la Renaissance.",
+   "ar": "المعرض بيجمع روائع من عصر النهضة",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "fr-c1-day22-s02",
+   "fr": "Ce film a été salué par la critique.",
+   "ar": "الفيلم ده اتحيّا من النقاد",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "fr-c1-day22-s03",
+   "fr": "Le metteur en scène renouvelle le répertoire classique.",
+   "ar": "المخرج بيجدد الريبرتوار الكلاسيكي",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "fr-c1-day22-s04",
+   "fr": "La salle était comble ce soir-là.",
+   "ar": "القاعة كانت ممتلئة الليلة دي",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "fr-c1-day22-s05",
+   "fr": "Le musée a acquis une toile de Monet.",
+   "ar": "المتحف اشترى لوحة لمونيه",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "fr-c1-day22-s06",
+   "fr": "Cette œuvre défie toute classification.",
+   "ar": "العمل ده بيتحدى أي تصنيف",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "fr-c1-day22-s07",
+   "fr": "Le public a ovationné les musiciens.",
+   "ar": "الجمهور صفق للموسيقيين وقوفاً",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "fr-c1-day22-s08",
+   "fr": "L'art est un miroir tendu à la société.",
+   "ar": "الفن مرآة للمجتمع",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "fr-c1-day22-s09",
+   "fr": "Les subventions culturelles sont menacées.",
+   "ar": "الدعم الثقافي مهدد",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "fr-c1-day22-s10",
+   "fr": "Le patrimoine mérite d'être préservé.",
+   "ar": "التراث يستحق إنه يتحافظ عليه",
+   "bytes": 26112
+  }
+ ]
+}
