@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "fr-c1-day25-s01",
+   "fr": "La solidarité intergénérationnelle est essentielle.",
+   "ar": "التضامن بين الأجيال أساسي",
+   "bytes": 33408
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "fr-c1-day25-s02",
+   "fr": "Le vivre-ensemble repose sur le respect mutuel.",
+   "ar": "العيش المشترك قايم على الاحترام المتبادل",
+   "bytes": 29952
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "fr-c1-day25-s03",
+   "fr": "Les mentalités évoluent lentement.",
+   "ar": "العقليات بتتغير ببطء",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "fr-c1-day25-s04",
+   "fr": "L'individualisme gagne du terrain.",
+   "ar": "الفردية بتكسب أرض",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "fr-c1-day25-s05",
+   "fr": "Les jeunes aspirent à un meilleur équilibre de vie.",
+   "ar": "الشباب بيتطلعوا لتوازن حياة أحسن",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "fr-c1-day25-s06",
+   "fr": "La consommation excessive pose question.",
+   "ar": "الاستهلاك المفرط بيطرح أسئلة",
+   "bytes": 23424
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "fr-c1-day25-s07",
+   "fr": "Le bénévolat tisse du lien social.",
+   "ar": "التطوع بينسج الروابط الاجتماعية",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "fr-c1-day25-s08",
+   "fr": "Les inégalités fragilisent la cohésion nationale.",
+   "ar": "التفاوت بيضعف التماسك الوطني",
+   "bytes": 32064
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "fr-c1-day25-s09",
+   "fr": "Chacun a droit à une seconde chance.",
+   "ar": "كل واحد له حق في فرصة تانية",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "fr-c1-day25-s10",
+   "fr": "Le respect de la différence enrichit la société.",
+   "ar": "احترام الاختلاف بيثري المجتمع",
+   "bytes": 24384
+  }
+ ]
+}

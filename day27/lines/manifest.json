@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "fr-c1-day27-s01",
+   "fr": "Je suis bouleversé par cette nouvelle.",
+   "ar": "أنا متأثر جداً بالخبر ده",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "fr-c1-day27-s02",
+   "fr": "Elle n'a pas caché son soulagement.",
+   "ar": "ما خبتش ارتياحها",
+   "bytes": 18048
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "fr-c1-day27-s03",
+   "fr": "Cette injustice me révolte profondément.",
+   "ar": "الظلم ده بيثيرني جداً",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "fr-c1-day27-s04",
+   "fr": "Il éprouve une certaine amertume.",
+   "ar": "بيحس بمرارة معينة",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "fr-c1-day27-s05",
+   "fr": "Quelle ne fut pas ma surprise de le retrouver là !",
+   "ar": "كانت مفاجأة كبيرة إني لقيته هناك!",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "fr-c1-day27-s06",
+   "fr": "Ses éloges m'ont touché au plus profond.",
+   "ar": "مديحه لمسني من الأعماق",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "fr-c1-day27-s07",
+   "fr": "J'en suis encore tout retourné.",
+   "ar": "لسه متأثر بيها",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "fr-c1-day27-s08",
+   "fr": "Elle a fondu en larmes.",
+   "ar": "انهارت في العياط",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "fr-c1-day27-s09",
+   "fr": "Sa gentillesse m'a désarmé.",
+   "ar": "طيبته نزعت سلاحي",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "fr-c1-day27-s10",
+   "fr": "Je lui en veux de m'avoir menti.",
+   "ar": "زعلان منه إنه كذب علي",
+   "bytes": 17472
+  }
+ ]
+}
