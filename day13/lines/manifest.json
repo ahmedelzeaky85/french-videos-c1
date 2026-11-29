@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "fr-c1-day13-s01",
+   "fr": "Le gouvernement a essuyé de vives critiques.",
+   "ar": "الحكومة تعرضت لانتقادات حادة",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "fr-c1-day13-s02",
+   "fr": "La loi a été adoptée à une courte majorité.",
+   "ar": "القانون اتمرر بأغلبية ضئيلة",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "fr-c1-day13-s03",
+   "fr": "L'opposition réclame la démission du ministre.",
+   "ar": "المعارضة بتطالب باستقالة الوزير",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "fr-c1-day13-s04",
+   "fr": "Le scrutin s'est déroulé dans le calme.",
+   "ar": "الاقتراع تم في هدوء",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "fr-c1-day13-s05",
+   "fr": "Le taux d'abstention a atteint un niveau record.",
+   "ar": "نسبة الامتناع عن التصويت بلغت رقم قياسي",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "fr-c1-day13-s06",
+   "fr": "Cette mesure suscite un débat passionné.",
+   "ar": "الإجراء ده بيثير نقاش حاد",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "fr-c1-day13-s07",
+   "fr": "Les syndicats appellent à la grève générale.",
+   "ar": "النقابات بتدعو لإضراب عام",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "fr-c1-day13-s08",
+   "fr": "Le président a prononcé un discours solennel.",
+   "ar": "الرئيس ألقى خطاب رسمي",
+   "bytes": 32448
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "fr-c1-day13-s09",
+   "fr": "La société civile joue un rôle déterminant.",
+   "ar": "المجتمع المدني بيلعب دور حاسم",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "fr-c1-day13-s10",
+   "fr": "Les citoyens aspirent à plus de transparence.",
+   "ar": "المواطنين بيتطلعوا لشفافية أكبر",
+   "bytes": 24768
+  }
+ ]
+}

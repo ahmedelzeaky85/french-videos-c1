@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "fr-c1-day15-s01",
+   "fr": "Ce roman dépeint la société du dix-neuvième siècle.",
+   "ar": "الرواية دي بتصور مجتمع القرن التاسع عشر",
+   "bytes": 31872
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "fr-c1-day15-s02",
+   "fr": "L'auteur manie la langue avec une rare élégance.",
+   "ar": "المؤلف بيستخدم اللغة بأناقة نادرة",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "fr-c1-day15-s03",
+   "fr": "Le récit est porté par un narrateur énigmatique.",
+   "ar": "الحكي بيحمله راوي غامض",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "fr-c1-day15-s04",
+   "fr": "Cette œuvre a marqué toute une génération.",
+   "ar": "العمل ده ترك أثر على جيل كامل",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "fr-c1-day15-s05",
+   "fr": "Le poète évoque la fuite du temps.",
+   "ar": "الشاعر بيتكلم عن مرور الزمن",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "fr-c1-day15-s06",
+   "fr": "L'intrigue se noue dans les premiers chapitres.",
+   "ar": "الحبكة بتتعقد في الفصول الأولى",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "fr-c1-day15-s07",
+   "fr": "Elle a obtenu le prix Goncourt.",
+   "ar": "هي حصلت على جائزة غونكور",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "fr-c1-day15-s08",
+   "fr": "Son style est d'une sobriété remarquable.",
+   "ar": "أسلوبه بسيط بشكل ملحوظ",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "fr-c1-day15-s09",
+   "fr": "La traduction trahit parfois l'esprit du texte.",
+   "ar": "الترجمة أحياناً بتخون روح النص",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "fr-c1-day15-s10",
+   "fr": "Lire permet de s'évader sans quitter son fauteuil.",
+   "ar": "القراءة بتسمح نهرب من غير ما نقوم من الكرسي",
+   "bytes": 27072
+  }
+ ]
+}
