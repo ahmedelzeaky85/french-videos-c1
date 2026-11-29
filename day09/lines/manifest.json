@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "fr-c1-day09-s01",
+   "fr": "Les marchés ont réagi avec nervosité à cette annonce.",
+   "ar": "الأسواق تفاعلت بعصبية مع الإعلان",
+   "bytes": 31104
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "fr-c1-day09-s02",
+   "fr": "Le déficit public s'est creusé cette année.",
+   "ar": "العجز العام اتسع السنة دي",
+   "bytes": 25152
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "fr-c1-day09-s03",
+   "fr": "Les entreprises peinent à recruter du personnel qualifié.",
+   "ar": "الشركات بتواجه صعوبة تعين موظفين مؤهلين",
+   "bytes": 29184
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "fr-c1-day09-s04",
+   "fr": "Une récession semble désormais inévitable.",
+   "ar": "الركود بقى يبدو حتمي",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "fr-c1-day09-s05",
+   "fr": "La banque centrale a relevé ses taux directeurs.",
+   "ar": "البنك المركزي رفع أسعار الفائدة",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "fr-c1-day09-s06",
+   "fr": "Le secteur des services tire la croissance.",
+   "ar": "قطاع الخدمات هو اللي بيدفع النمو",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "fr-c1-day09-s07",
+   "fr": "Les exportations ont chuté de moitié.",
+   "ar": "الصادرات انخفضت للنص",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "fr-c1-day09-s08",
+   "fr": "Le chômage de longue durée reste préoccupant.",
+   "ar": "البطالة طويلة الأمد لسه مقلقة",
+   "bytes": 25152
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "fr-c1-day09-s09",
+   "fr": "Cette réforme vise à assainir les finances publiques.",
+   "ar": "الإصلاح ده يهدف لتصحيح المالية العامة",
+   "bytes": 25728
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "fr-c1-day09-s10",
+   "fr": "Les inégalités se creusent malgré la reprise.",
+   "ar": "التفاوت بيزيد رغم التعافي",
+   "bytes": 27072
+  }
+ ]
+}

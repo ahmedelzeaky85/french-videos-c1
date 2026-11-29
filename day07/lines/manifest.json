@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "fr-c1-day07-s01",
+   "fr": "Ce document s'articule autour de trois axes.",
+   "ar": "الوثيقة دي بتدور حول ثلاث محاور",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "fr-c1-day07-s02",
+   "fr": "L'auteur soutient que la culture favorise l'intégration.",
+   "ar": "المؤلف بيرى إن الثقافة بتشجع الاندماج",
+   "bytes": 28032
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "fr-c1-day07-s03",
+   "fr": "Cette analyse met en lumière plusieurs contradictions.",
+   "ar": "التحليل ده بيسلط الضوء على تناقضات",
+   "bytes": 27648
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "fr-c1-day07-s04",
+   "fr": "Force est de reconnaître la portée de cette étude.",
+   "ar": "لازم نعترف بأهمية الدراسة دي",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "fr-c1-day07-s05",
+   "fr": "En définitive, la question demeure ouverte.",
+   "ar": "في النهاية السؤال لسه مفتوح",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "fr-c1-day07-s06",
+   "fr": "L'enjeu principal est de concilier liberté et sécurité.",
+   "ar": "الرهان الأساسي هو التوفيق بين الحرية والأمن",
+   "bytes": 38208
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "fr-c1-day07-s07",
+   "fr": "Les deux textes divergent sur l'interprétation des faits.",
+   "ar": "النصين مختلفين في تفسير الوقائع",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "fr-c1-day07-s08",
+   "fr": "Cette démonstration repose sur des données solides.",
+   "ar": "البرهان ده قايم على بيانات قوية",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "fr-c1-day07-s09",
+   "fr": "Il ressort de cette comparaison que le modèle fonctionne.",
+   "ar": "يتضح من المقارنة إن النموذج بيشتغل",
+   "bytes": 28224
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "fr-c1-day07-s10",
+   "fr": "Pour étayer son propos, l'auteur cite plusieurs exemples.",
+   "ar": "لدعم كلامه المؤلف بيذكر أمثلة",
+   "bytes": 27648
+  }
+ ]
+}
