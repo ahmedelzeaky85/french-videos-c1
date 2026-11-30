@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 14,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Il faut garder un esprit critique face aux innovations.",
    "ar": "لازم نحافظ على روح نقدية تجاه الابتكارات",
    "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day14-line011.mp3",
+   "sentence_id": "fr-c1-day14-s11",
+   "fr": "Les avancées scientifiques transforment notre quotidien.",
+   "ar": "التقدم العلمي بيغير حياتنا اليومية",
+   "bytes": 28992
+  },
+  {
+   "line": 12,
+   "file": "day14-line012.mp3",
+   "sentence_id": "fr-c1-day14-s12",
+   "fr": "L'intelligence artificielle soulève de nombreuses questions éthiques.",
+   "ar": "الذكاء الاصطناعي بيطرح أسئلة أخلاقية كتير",
+   "bytes": 34944
+  },
+  {
+   "line": 13,
+   "file": "day14-line013.mp3",
+   "sentence_id": "fr-c1-day14-s13",
+   "fr": "Les données personnelles doivent être protégées.",
+   "ar": "البيانات الشخصية لازم تتحمي",
+   "bytes": 24192
+  },
+  {
+   "line": 14,
+   "file": "day14-line014.mp3",
+   "sentence_id": "fr-c1-day14-s14",
+   "fr": "L'expérience n'a pas pu être reproduite.",
+   "ar": "التجربة ما اتكررتش",
+   "bytes": 23424
+  },
+  {
+   "line": 15,
+   "file": "day14-line015.mp3",
+   "sentence_id": "fr-c1-day14-s15",
+   "fr": "La technologie présente à la fois des chances et des risques.",
+   "ar": "التكنولوجيا فيها فرص ومخاطر",
+   "bytes": 31872
   }
  ]
 }

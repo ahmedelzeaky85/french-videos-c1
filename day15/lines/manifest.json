@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 15,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -82,6 +82,46 @@
    "sentence_id": "fr-c1-day15-s10",
    "fr": "Lire permet de s'évader sans quitter son fauteuil.",
    "ar": "القراءة بتسمح نهرب من غير ما نقوم من الكرسي",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day15-line011.mp3",
+   "sentence_id": "fr-c1-day15-s11",
+   "fr": "Ce roman retrace l'ascension et la chute d'une famille.",
+   "ar": "الرواية بترصد صعود وسقوط عيلة",
+   "bytes": 33984
+  },
+  {
+   "line": 12,
+   "file": "day15-line012.mp3",
+   "sentence_id": "fr-c1-day15-s12",
+   "fr": "L'écriture de l'auteur est d'une grande sobriété.",
+   "ar": "كتابة المؤلف في غاية البساطة",
+   "bytes": 26304
+  },
+  {
+   "line": 13,
+   "file": "day15-line013.mp3",
+   "sentence_id": "fr-c1-day15-s13",
+   "fr": "Les personnages sont d'une vérité saisissante.",
+   "ar": "الشخصيات واقعية بشكل مدهش",
+   "bytes": 29952
+  },
+  {
+   "line": 14,
+   "file": "day15-line014.mp3",
+   "sentence_id": "fr-c1-day15-s14",
+   "fr": "Le narrateur reste volontairement ambigu.",
+   "ar": "الراوي بيفضل غامض عن قصد",
+   "bytes": 25152
+  },
+  {
+   "line": 15,
+   "file": "day15-line015.mp3",
+   "sentence_id": "fr-c1-day15-s15",
+   "fr": "Écrire, c'est mettre de l'ordre dans ses pensées.",
+   "ar": "الكتابة معناها ترتيب الأفكار",
    "bytes": 27072
   }
  ]

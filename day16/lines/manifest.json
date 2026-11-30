@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 16,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Nous léguons à nos enfants une planète fragile.",
    "ar": "بنورث ولادنا كوكب هش",
    "bytes": 33792
+  },
+  {
+   "line": 11,
+   "file": "day16-line011.mp3",
+   "sentence_id": "fr-c1-day16-s11",
+   "fr": "Le changement climatique est désormais une réalité.",
+   "ar": "تغير المناخ بقى حقيقة",
+   "bytes": 29952
+  },
+  {
+   "line": 12,
+   "file": "day16-line012.mp3",
+   "sentence_id": "fr-c1-day16-s12",
+   "fr": "Les émissions doivent baisser de façon drastique.",
+   "ar": "الانبعاثات لازم تقل بشكل كبير",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day16-line013.mp3",
+   "sentence_id": "fr-c1-day16-s13",
+   "fr": "La biodiversité s'effondre à un rythme alarmant.",
+   "ar": "التنوع البيولوجي بينهار بسرعة مقلقة",
+   "bytes": 29184
+  },
+  {
+   "line": 14,
+   "file": "day16-line014.mp3",
+   "sentence_id": "fr-c1-day16-s14",
+   "fr": "Chacun peut apporter sa pierre à l'édifice.",
+   "ar": "كل واحد ممكن يساهم بنصيبه",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day16-line015.mp3",
+   "sentence_id": "fr-c1-day16-s15",
+   "fr": "Nous sommes à un tournant décisif.",
+   "ar": "إحنا عند نقطة تحول حاسمة",
+   "bytes": 23808
   }
  ]
 }
