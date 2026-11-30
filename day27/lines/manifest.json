@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 27,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Je lui en veux de m'avoir menti.",
    "ar": "زعلان منه إنه كذب علي",
    "bytes": 17472
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "fr-c1-day27-s11",
+   "fr": "Je suis partagé entre deux sentiments.",
+   "ar": "أنا ممزق بين شعورين",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "fr-c1-day27-s12",
+   "fr": "Une douce nostalgie l'a envahi.",
+   "ar": "حنين لطيف غمره",
+   "bytes": 24384
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "fr-c1-day27-s13",
+   "fr": "Elle a peiné à cacher son émotion.",
+   "ar": "اتعبت وهي بتخبي تأثرها",
+   "bytes": 22848
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "fr-c1-day27-s14",
+   "fr": "Je reste sans voix.",
+   "ar": "أنا مش لاقي كلام",
+   "bytes": 13632
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "fr-c1-day27-s15",
+   "fr": "Cela m'a profondément touché.",
+   "ar": "ده لمسني بعمق",
+   "bytes": 17664
   }
  ]
 }

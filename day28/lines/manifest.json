@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 28,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Je vous remercie de votre patience et de votre écoute.",
    "ar": "شكراً لصبركم واستماعكم",
    "bytes": 29184
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "fr-c1-day28-s11",
+   "fr": "Je propose que nous nous rejoignions à mi-chemin.",
+   "ar": "أنا بقترح نتقابل في النص",
+   "bytes": 24768
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "fr-c1-day28-s12",
+   "fr": "Cette offre ne nous convient malheureusement pas.",
+   "ar": "العرض ده للأسف مش مناسبنا",
+   "bytes": 24768
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "fr-c1-day28-s13",
+   "fr": "Chacun devra faire des concessions.",
+   "ar": "كل واحد لازم يتنازل شوية",
+   "bytes": 19008
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "fr-c1-day28-s14",
+   "fr": "L'essentiel est que les deux parties y trouvent leur compte.",
+   "ar": "المهم إن الطرفين يستفيدوا",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "fr-c1-day28-s15",
+   "fr": "Nous consignons l'accord par écrit.",
+   "ar": "هنسجل الاتفاق كتابة",
+   "bytes": 20352
   }
  ]
 }

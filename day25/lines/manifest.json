@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 25,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Le respect de la différence enrichit la société.",
    "ar": "احترام الاختلاف بيثري المجتمع",
    "bytes": 24384
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "fr-c1-day25-s11",
+   "fr": "Les valeurs d'une société évoluent sans cesse.",
+   "ar": "قيم المجتمع بتتطور باستمرار",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "fr-c1-day25-s12",
+   "fr": "Les générations ne pensent pas toujours de la même manière.",
+   "ar": "الأجيال مش دايما بتفكر بنفس الطريقة",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "fr-c1-day25-s13",
+   "fr": "La tolérance suppose le respect mutuel.",
+   "ar": "التسامح بيفترض احتراما متبادلا",
+   "bytes": 29568
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "fr-c1-day25-s14",
+   "fr": "Le bénévolat renforce la cohésion sociale.",
+   "ar": "التطوع بيقوي التماسك الاجتماعي",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "fr-c1-day25-s15",
+   "fr": "La prospérité seule ne fait pas le bonheur.",
+   "ar": "الرخا لوحده مش بيسعد",
+   "bytes": 27072
   }
  ]
 }

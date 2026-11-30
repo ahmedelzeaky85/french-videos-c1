@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 29,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Nul ne peut ignorer les leçons du passé.",
    "ar": "مفيش حد يقدر يتجاهل دروس الماضي",
    "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day29-line011.mp3",
+   "sentence_id": "fr-c1-day29-s11",
+   "fr": "Avec le recul, ce fut une période très riche.",
+   "ar": "بعد ما نبص ورا كانت فترة غنية جدا",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day29-line012.mp3",
+   "sentence_id": "fr-c1-day29-s12",
+   "fr": "On n'apprend une langue qu'en la pratiquant.",
+   "ar": "مش بنتعلم لغة إلا لما نمارسها",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day29-line013.mp3",
+   "sentence_id": "fr-c1-day29-s13",
+   "fr": "Les progrès sont tout à fait visibles.",
+   "ar": "التقدم واضح جدا",
+   "bytes": 22464
+  },
+  {
+   "line": 14,
+   "file": "day29-line014.mp3",
+   "sentence_id": "fr-c1-day29-s14",
+   "fr": "La persévérance finit toujours par payer.",
+   "ar": "المثابرة في الآخر بتأتي بثمارها",
+   "bytes": 23424
+  },
+  {
+   "line": 15,
+   "file": "day29-line015.mp3",
+   "sentence_id": "fr-c1-day29-s15",
+   "fr": "Nous voici prêts pour le niveau suivant.",
+   "ar": "إحنا جاهزين للمستوى الجاي",
+   "bytes": 22272
   }
  ]
 }
