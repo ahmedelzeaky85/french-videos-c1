@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 19,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Le lecteur averti sait faire la part des choses.",
    "ar": "القارئ الواعي بيعرف يفرق",
    "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "fr-c1-day19-s11",
+   "fr": "Les fausses informations circulent à la vitesse de l'éclair.",
+   "ar": "الأخبار الكاذبة بتنتشر بسرعة البرق",
+   "bytes": 31104
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "fr-c1-day19-s12",
+   "fr": "Il faut toujours vérifier ses sources.",
+   "ar": "لازم دايما نتأكد من مصادرنا",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "fr-c1-day19-s13",
+   "fr": "La liberté de la presse est un acquis précieux.",
+   "ar": "حرية الصحافة مكسب ثمين",
+   "bytes": 26688
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "fr-c1-day19-s14",
+   "fr": "Le titre était volontairement racoleur.",
+   "ar": "العنوان كان مثير عن قصد",
+   "bytes": 24192
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "fr-c1-day19-s15",
+   "fr": "L'éducation aux médias devient indispensable.",
+   "ar": "التثقيف الإعلامي بقى ضروري",
+   "bytes": 27264
   }
  ]
 }

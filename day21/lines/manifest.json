@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 21,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Nul ne peut ignorer les leçons du passé.",
    "ar": "مفيش حد يقدر يتجاهل دروس الماضي",
    "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "fr-c1-day21-s11",
+   "fr": "Les événements de cette époque ont marqué l'Europe.",
+   "ar": "أحداث الفترة دي ساهمت في تشكيل أوروبا",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "fr-c1-day21-s12",
+   "fr": "Les témoins racontent ce qu'ils ont vécu.",
+   "ar": "الشهود بيحكوا اللي عاشوه",
+   "bytes": 21888
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "fr-c1-day21-s13",
+   "fr": "L'Histoire ne se répète pas, mais elle rime.",
+   "ar": "التاريخ مش بيعيد نفسه بس بيتشابه",
+   "bytes": 32448
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "fr-c1-day21-s14",
+   "fr": "Les archives ont enfin été ouvertes au public.",
+   "ar": "الأرشيف اتفتح للجمهور أخيرا",
+   "bytes": 28608
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "fr-c1-day21-s15",
+   "fr": "Le devoir de mémoire incombe à chacun.",
+   "ar": "واجب التذكر على كل واحد",
+   "bytes": 25344
   }
  ]
 }
