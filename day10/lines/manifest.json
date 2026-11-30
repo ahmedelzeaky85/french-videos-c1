@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 10,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "La société a déposé le bilan.",
    "ar": "الشركة أعلنت إفلاسها",
    "bytes": 17664
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "fr-c1-day10-s11",
+   "fr": "Les parties s'engagent à respecter la confidentialité.",
+   "ar": "الأطراف بيلتزموا بالسرية",
+   "bytes": 30528
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "fr-c1-day10-s12",
+   "fr": "Le vendeur garantit la conformité du produit.",
+   "ar": "البايع بيضمن مطابقة المنتج",
+   "bytes": 28224
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "fr-c1-day10-s13",
+   "fr": "Tout litige sera soumis à un tribunal arbitral.",
+   "ar": "أي نزاع هيتعرض على هيئة تحكيم",
+   "bytes": 29952
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "fr-c1-day10-s14",
+   "fr": "Le délai de paiement est fixé à trente jours.",
+   "ar": "مهلة الدفع تلاتين يوم",
+   "bytes": 27264
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "fr-c1-day10-s15",
+   "fr": "La responsabilité du transporteur est limitée.",
+   "ar": "مسؤولية الناقل محدودة",
+   "bytes": 28224
   }
  ]
 }

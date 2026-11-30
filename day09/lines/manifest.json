@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 9,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Les inégalités se creusent malgré la reprise.",
    "ar": "التفاوت بيزيد رغم التعافي",
    "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "fr-c1-day09-s11",
+   "fr": "Le taux de chômage a légèrement baissé.",
+   "ar": "نسبة البطالة نزلت شوية",
+   "bytes": 23232
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "fr-c1-day09-s12",
+   "fr": "Les investisseurs se montrent de plus en plus prudents.",
+   "ar": "المستثمرين بقوا أكتر حذر",
+   "bytes": 27648
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "fr-c1-day09-s13",
+   "fr": "La banque centrale a relevé ses taux directeurs.",
+   "ar": "البنك المركزي رفع أسعار الفايدة",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "fr-c1-day09-s14",
+   "fr": "Les petites entreprises souffrent de la hausse des coûts.",
+   "ar": "الشركات الصغيرة بتعاني من ارتفاع التكاليف",
+   "bytes": 27264
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "fr-c1-day09-s15",
+   "fr": "Une reprise durable reste difficile à prévoir.",
+   "ar": "التعافي المستمر صعب نتوقعه",
+   "bytes": 28992
   }
  ]
 }
