@@ -1,7 +1,7 @@
 {
  "level": "c1",
  "day": 4,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "On ne peut qu'en conclure que le débat reste ouvert.",
    "ar": "مش ممكن نستنتج غير إن النقاش مفتوح",
    "bytes": 28608
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "fr-c1-day04-s11",
+   "fr": "D'un côté, l'idée séduit ; de l'autre, elle inquiète.",
+   "ar": "من ناحية الفكرة بتجذب ومن ناحية بتقلق",
+   "bytes": 36672
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "fr-c1-day04-s12",
+   "fr": "On pourrait objecter que ce raisonnement est trop simple.",
+   "ar": "ممكن نعترض إن الاستدلال ده بسيط زيادة",
+   "bytes": 26304
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "fr-c1-day04-s13",
+   "fr": "Je partage votre avis, à une nuance près.",
+   "ar": "أنا موافقك في رأيك مع فرق بسيط",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "fr-c1-day04-s14",
+   "fr": "Tout dépend de la manière dont la mesure sera appliquée.",
+   "ar": "كل حاجة بتعتمد على إزاي هتتطبق الإجراءات",
+   "bytes": 28032
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "fr-c1-day04-s15",
+   "fr": "En définitive, les deux positions se rejoignent.",
+   "ar": "في النهاية الموقفين بيتقابلوا",
+   "bytes": 28032
   }
  ]
 }
